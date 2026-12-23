@@ -10,7 +10,7 @@ Read the current docs before writing code, they are short plain text:
 
 Rules that save the user trouble:
 
-- Base address `https://api.grand6.dev`. Without a key there are 60 requests an hour per IP address. Keep answers in a cache, at least for an hour.
+- Base address `https://api.grand6.dev`. Without a key there are 30 requests an hour per IP address. Keep answers in a cache, at least for an hour.
 - A key goes into the header `X-API-Key` and stays on a server. Never put it into a web page.
 - Lists come in pages: follow `meta.next_cursor`, up to `limit=100` per page.
 - After a 429 wait for the seconds in `Retry-After`.
