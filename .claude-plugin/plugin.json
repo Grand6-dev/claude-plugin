@@ -1,0 +1,11 @@
+{
+  "name": "grand6",
+  "displayName": "Grand6 for GTA 6",
+  "version": "1.0.0",
+  "description": "Ask Claude about GTA 6: safe codes, money routes, places, vehicles and news. Also helps you build with the Grand6 API.",
+  "author": { "name": "Grand6", "url": "https://grand6.dev" },
+  "homepage": "https://developers.grand6.dev/docs/mcp",
+  "repository": "https://github.com/Grand6-dev/claude-plugin",
+  "license": "MIT",
+  "keywords": ["gta-6", "mcp", "safe-codes", "gaming"]
+}

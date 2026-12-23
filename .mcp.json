@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "grand6": {
+      "type": "http",
+      "url": "https://api.grand6.dev/mcp",
+      "headers": { "X-API-Key": "${GRAND6_KEY:-}" }
+    }
+  }
+}

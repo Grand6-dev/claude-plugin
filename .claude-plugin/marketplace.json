@@ -1,0 +1,12 @@
+{
+  "name": "grand6",
+  "description": "The Grand6 plugin for Claude Code",
+  "owner": { "name": "Grand6", "url": "https://grand6.dev" },
+  "plugins": [
+    {
+      "name": "grand6",
+      "source": "./",
+      "description": "GTA 6 safe codes, money routes, places, vehicles and news for Claude, with the Grand6 MCP server"
+    }
+  ]
+}
