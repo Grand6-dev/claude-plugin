@@ -32,7 +32,7 @@ A real session with the plugin on 2026-12-23, shortened to the calls and the ans
 
 ## Key
 
-It works without a key for 60 tool calls an hour. For a limit of your own, set the variable `GRAND6_KEY` to [a free key](https://developers.grand6.dev/account/keys) before you start Claude Code.
+It works without a key for 30 tool calls an hour. For a limit of your own, set the variable `GRAND6_KEY` to [a free key](https://developers.grand6.dev/account/keys) before you start Claude Code.
 
 ## Privacy
 
